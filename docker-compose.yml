@@ -1,0 +1,9 @@
+services:
+  vouchervault:
+    image: 
+l4rm4nd/vouchervault
+:
+1.31.x
+    restart: unless-stopped
+    environment:
+      TZ: Asia/Shanghai

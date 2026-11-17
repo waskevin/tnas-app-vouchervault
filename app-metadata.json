@@ -1,0 +1,13 @@
+{
+  "name": "VoucherVault",
+  "source": "https://github.com/l4rm4nd/VoucherVault",
+  "docker_image": "l4rm4nd/vouchervault:1.31.x",
+  "version": "1.31.x",
+  "repository": "https://github.com/waskevin/tnas-app-vouchervault",
+  "architectures": [
+    "linux/amd64",
+    "linux/arm64"
+  ],
+  "description": "VoucherVault container application prepared for TerraMaster TOS",
+  "submission_status": "not_submitted"
+}
