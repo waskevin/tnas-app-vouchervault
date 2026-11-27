@@ -22,8 +22,11 @@ VoucherVault 是一个可在自有 NAS 上运行的容器应用。
 ## Docker 运行示例
 
 ```bash
-docker run -d --name vouchervault --restart unless-stopped -e TZ=Asia/Shanghai l4rm4nd/vouchervault:1.31.x
+docker compose up -d
 ```
+
+首次启动会创建默认 `admin` 管理员并在容器日志输出一次性密码。部署前必须将
+`CHANGE_ME_SECRET_KEY` 替换为管理员保存的强随机值，并持久化 `./data/database`。
 
 如应用提供 Web UI，请根据上游文档和镜像暴露端口配置 TOS 应用端口映射；不要直接复用系统保留端口。数据目录应映射到 NAS 应用数据目录，以便升级和备份。
 

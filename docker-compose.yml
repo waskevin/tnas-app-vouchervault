@@ -2,5 +2,12 @@ services:
   vouchervault:
     image: l4rm4nd/vouchervault:1.31.x
     restart: unless-stopped
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./data/database:/app/volume-data/database
     environment:
       TZ: Asia/Shanghai
+      DOMAIN: localhost
+      PORT: "8000"
+      SECRET_KEY: CHANGE_ME_SECRET_KEY
